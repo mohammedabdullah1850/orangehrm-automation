@@ -18,7 +18,7 @@ public class BaseClass {
 		driver.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
 		
 	}
-	@AfterClass
+	
 	public void teardown() {
 		if(driver != null) {
 			driver.quit();
